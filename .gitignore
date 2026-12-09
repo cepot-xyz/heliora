@@ -13,4 +13,5 @@ opencode.jsonc
 !README.md
 Assets/Lobby Banner 1/
 Notes/
-resource-pack/
+resource-pack/*
+!resource-pack/heliora-resource-pack.zip
